@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>MY First Web Page</title>
+</head>
+<body>
+
+    <h1>Welcome to HTML</h1>
+    <h2>Welcome to HTML</h2>
+    <h3>Welcome to HTML</h3>
+    <h4>Welcome to HTML</h4>
+    <h5>Welcome to HTML</h5>
+    <h6>Welcome to HTML</h6>
+
+    <p>My name is Nandini. I'm from Kondepalli.</p>
+    <p>I like reading Books and listening music.</p>
+    <p>I have Strong knowledge on programming language like python, sql, mongodb, html.</p>
+
+    <p>Name: Nandini</p>
+    <p>College: MITS</p>
+    <p>Dept: CSN</p>
+
+    <hr>
+
+    <p>A simple paragraph is a group of connected sentences that focus on one main idea.</p>
+
+    <p>A simple paragraph is a group of connected sentences that focus on one main idea.<br><br>
+    It usually starts with a topic sentence and ends with a conclusion.</p>
+
+    <p>My Name is <b>NANDINI</b> I am from Kondepalli</p>
+    <p><i>My Name is NANDINI</i></p>
+    <p><u>My Name is NANDINI</u></p>
+
+    <p>a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></p>
+    <p>H<sub>2</sub>O</p>
+
+    <p><del>A simple paragraph is a group of connected sentences.</del></p>
+    <p><mark>a group of connected sentences that focus on one main idea</mark></p>
+    <p><strong>A group of connected sentences.</strong></p>
+
+    <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C++</li>
+        <li>Ruby</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <ol>
+        <li>DBMS</li>
+        <li>Software Engineering</li>
+        <li>Operating Systems</li>
+        <li>Computer Networks</li>
+        <li>Image Processing</li>
+    </ol>
+
+    <h2>Nested list</h2>
+
+    <ul>
+        <li>Frontend
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </li>
+
+        <li>Backend
+            <ul>
+                <li>Node JS</li>
+                <li>Python</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Shopping list</h2>
+    <ul>
+        <li>Clothes</li>
+        <li>Groceries</li>
+        <li>Books</li>
+    </ul>
+
+    <a href="https://google.com">Click Here</a><br><br>
+    <a href="https://google.com" target="_blank">Click Here New Tab</a><br><br>
+    <a href="mailto:example@email.com">Send Email</a><br><br>
+    <a href="tel:+1234567890">Call Us</a><br><br>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlnv9P81oWBmPjYSYhiRPEJST2eioqIwtePLFXEuxaGLQYaINCHRnm1xAkmxt9M30-61pq1FJQaPAUNzcyBuZTJ1wx0QziGNICqpFbCM&s=10">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlnv9P81oWBmPjYSYhiRPEJST2eioqIwtePLFXEuxaGLQYaINCHRnm1xAkmxt9M30-61pq1FJQaPAUNzcyBuZTJ1wx0QziGNICqpFbCM&s=10" height="500" width="400">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlnv9P81oWBmPjYSYhiRPEJST2eioqIwtePLFXEuxaGLQYaINCHRnm1xAkmxt9M30-61pq1FJQaPAUNzcyBuZTJ1wx0QziGNICqpFbCM&s=10" alt="image display">
+
+    <div style="display:flex; gap:15px; justify-content:center;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlnv9P81oWBmPjYSYhiRPEJST2eioqIwtePLFXEuxaGLQYaINCHRnm1xAkmxt9M30-61pq1FJQaPAUNzcyBuZTJ1wx0QziGNICqpFbCM&s=10" style="width:30%;">
+        <img src="https://preview.redd.it/a-controversial-take-on-jr-ntr-v0-sifay4xvlnfe1.jpeg" style="width:30%;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Jr-NTRspotted-promoting-RRR-on-sets-of-The_Kapil_Sharma_Show_%28cropped%29.jpg/250px-Jr-NTRspotted-promoting-RRR-on-sets-of-The_Kapil_Sharma_Show_%28cropped%29.jpg" style="width:30%;">
+    </div>
+
+    <table border="1">
+        <tr>
+            <th>Student id</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>33</td>
+            <td>Nandini</td>
+            <td>CSE</td>
+        </tr>
+    </table>
+
+    <h2>Marks Table</h2>
+    <table border="1">
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>JS</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Nandini</td>
+            <td>90</td>
+            <td>88</td>
+            <td>92</td>
+        </tr>
+    </table>
+
+    <h2>Employee Table</h2>
+    <table border="1">
+        <tr>
+            <th>Emp ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>E104</td>
+            <td>Nandini</td>
+            <td>Developer</td>
+            <td>60000</td>
+        </tr>
+    </table>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        Name: <input type="text"><br><br>
+        Email: <input type="email"><br><br>
+        Phone: <input type="tel"><br><br>
+        Password: <input type="password"><br><br>
+
+        Gender:
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female<br><br>
+
+        Hobbies:
+        <input type="checkbox">Reading
+        <input type="checkbox">Music<br><br>
+
+        Department:
+        <select>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+        </select><br><br>
+
+        Address:
+        <textarea rows="5" cols="30"></textarea><br><br>
+
+        <input type="submit">
+        <input type="reset">
+    </form>
+
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>Video</h2>
+    <video width="400" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <h2>YouTube</h2>
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+    </iframe>
+
+    <hr>
+
+    <h2>Resume</h2>
+
+    <h3>Personal Details</h3>
+    <p><b>Name:</b> Nandini Chowdary</p>
+    <p><b>Email:</b> nandini@example.com</p>
+    <p><b>Phone:</b> +91 9876543210</p>
+
+    <h3>Education</h3>
+    <p>B.Tech CSE - MITS</p>
+
+    <h3>Skills</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>SQL</li>
+    </ul>
+
+    <h3>Declaration</h3>
+    <p>I hereby declare that all the information is true.</p>
+
+    <p><b>Place:</b> Madanapalle</p>
+    <p><b>Date:</b> ____</p>
+
+    <p><b>Signature:</b> Nandini</p>
+
+</body>
+</html>
