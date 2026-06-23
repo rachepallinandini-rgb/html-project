@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Position Tasks</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:20px;
+}
+.static-box{
+    width:100px;
+    height:100px;
+    background:skyblue;
+    margin:10px;
+    position:static;
+}
+header,main,footer{
+    position:static;
+    padding:20px;
+    margin:10px 0;
+    background:lightgray;
+}
+.relative-box{
+    width:150px;
+    height:100px;
+    background:orange;
+    position:relative;
+    left:50px;
+    top:30px;
+}
+.box{
+    width:100px;
+    height:100px;
+    background:lightgreen;
+    margin:10px;
+}
+.second{
+    position:relative;
+    left:100px;
+    top:50px;
+}
+.profile-card{
+    width:250px;
+    border:1px solid black;
+    text-align:center;
+    padding:20px;
+    margin-top:80px;
+}
+.profile-card img{
+    width:80px;
+    border-radius:50%;
+    position:relative;
+    top:-20px;
+}
+.navbar{
+    background:black;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+.logo{
+    position:relative;
+    left:20px;
+}
+.container{
+    width:300px;
+    height:200px;
+    border:2px solid black;
+    position:relative;
+    margin-top:20px;
+}
+.absolute-box{
+    width:80px;
+    height:80px;
+    background:red;
+    position:absolute;
+    top:20px;
+    left:30px;
+}
+.cart{
+    position:relative;
+    width:100px;
+    margin-top:20px;
+}
+.badge{
+    position:absolute;
+    top:-10px;
+    right:-10px;
+    background:red;
+    color:white;
+    border-radius:50%;
+    padding:5px 10px;
+}
+.student-card{
+    width:300px;
+    height:180px;
+    border:1px solid black;
+    position:relative;
+    margin-top:20px;
+    padding:20px;
+}
+.student-card img{
+    width:70px;
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+.gallery{
+    position:relative;
+    width:300px;
+    margin-top:20px;
+}
+.new-label{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:green;
+    color:white;
+    padding:5px;
+}
+.product-card{
+    width:250px;
+    border:1px solid black;
+    position:relative;
+    padding:20px;
+    margin-top:20px;
+}
+.offer{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:red;
+    color:white;
+    padding:5px;
+}
+.password-wrapper{
+    position:relative;
+    width:250px;
+    margin-top:20px;
+}
+.password-wrapper input{
+    width:100%;
+    padding:10px;
+}
+.icon{
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+.contact-btn{
+    position:fixed;
+    bottom:80px;
+    right:20px;
+    padding:10px;
+}
+.fixed-header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:black;
+    color:white;
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    padding:10px;
+}
+.top-btn{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    background:black;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+}
+.sticky-nav{
+    position:sticky;
+    top:0;
+    background:purple;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+.section{
+    height:300px;
+    border:1px solid #ccc;
+    margin-top:20px;
+}
+.section h2{
+    position:sticky;
+    top:0;
+    background:yellow;
+    padding:10px;
+}
+.table-container{
+    height:300px;
+    overflow:auto;
+    margin-top:20px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    border:1px solid black;
+    padding:10px;
+}
+th{
+    position:sticky;
+    top:0;
+    background:black;
+    color:white;
+}
+.spacer{
+    height:70px;
+}
+</style>
+</head>
+<body>
+<div class="fixed-header">Fixed Header (Task 14)</div>
+<div class="spacer"></div>
+<h2>Task 1 - Static Boxes</h2>
+<div class="static-box"></div>
+<div class="static-box"></div>
+<div class="static-box"></div>
+<h2>Task 2 - Static Layout</h2>
+<header>Header</header>
+<main>Main Content</main>
+<footer>Footer</footer>
+<h2>Task 3 - Relative Box</h2>
+<div class="relative-box">Relative Box</div>
+<h2>Task 4 - Move Second Box</h2>
+<div class="box"></div>
+<div class="box second"></div>
+<h2>Task 5 - Profile Card</h2>
+<div class="profile-card">
+<img src="https://via.placeholder.com/80">
+<h3>Nandini</h3>
+</div>
+<h2>Task 6 - Navbar</h2>
+<div class="navbar">
+<span class="logo">LOGO</span>
+</div>
+<h2>Task 7 - Absolute Position</h2>
+<div class="container">
+<div class="absolute-box"></div>
+</div>
+<h2>Task 8 - Notification Badge</h2>
+<div class="cart">
+Cart
+<span class="badge">5</span>
+</div>
+<h2>Task 9 - Student ID Card</h2>
+<div class="student-card">
+<h3>Student ID</h3>
+<p>Name : Nandini</p>
+<img src="https://via.placeholder.com/70">
+</div>
+<h2>Task 10 - Image Label</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300x200">
+<div class="new-label">NEW</div>
+</div>
+<h2>Task 11 - Product Card</h2>
+<div class="product-card">
+<div class="offer">20% OFF</div>
+<h3>Product Name</h3>
+<p>₹999</p>
+</div>
+<h2>Task 12 - Password Icon</h2>
+<div class="password-wrapper">
+<input type="password" placeholder="Password">
+<span class="icon">👁</span>
+</div>
+<button class="contact-btn">Contact Us</button>
+<button class="whatsapp">WhatsApp</button>
+<a href="#" class="top-btn">Top</a>
+<h2>Task 17 - Sticky Navbar</h2>
+<div class="sticky-nav">Sticky Navigation Bar</div>
+<div class="section">
+<h2>Section 1</h2>
+<p>Content Area</p>
+</div>
+<div class="section">
+<h2>Section 2</h2>
+<p>Content Area</p>
+</div>
+<div class="section">
+<h2>Section 3</h2>
+<p>Content Area</p>
+</div>
+<h2>Task 19 - Sticky Table Header</h2>
+<div class="table-container">
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+</tr>
+<tr><td>1</td><td>Nandini</td></tr>
+<tr><td>2</td><td>Ravi</td></tr>
+<tr><td>3</td><td>Sita</td></tr>
+<tr><td>4</td><td>Ram</td></tr>
+<tr><td>5</td><td>Kiran</td></tr>
+<tr><td>6</td><td>Anu</td></tr>
+<tr><td>7</td><td>Teja</td></tr>
+<tr><td>8</td><td>Deepa</td></tr>
+<tr><td>9</td><td>Sai</td></tr>
+<tr><td>10</td><td>Priya</td></tr>
+<tr><td>11</td><td>Ramesh</td></tr>
+<tr><td>12</td><td>Hari</td></tr>
+<tr><td>13</td><td>Vani</td></tr>
+<tr><td>14</td><td>Keerthi</td></tr>
+<tr><td>15</td><td>Surya</td></tr>
+<tr><td>16</td><td>Manoj</td></tr>
+<tr><td>17</td><td>Sindhu</td></tr>
+<tr><td>18</td><td>Pooja</td></tr>
+<tr><td>19</td><td>Madhu</td></tr>
+<tr><td>20</td><td>Ajay</td></tr>
+</table>
+</div>
+</body>
+</html>
+
